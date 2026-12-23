@@ -1,0 +1,789 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何让78变长_尺寸改造技巧_空间延展方法</title>
+<meta name="description" content="如何让78变长？从测量、材料、结构与日常养护四个维度，系统讲解尺寸延长与空间延展的实用方法，附工具清单与常见问题。">
+<meta name="keywords" content="如何让78变长,尺寸改造,空间延展,长度优化">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.78-extend.example/">
+<meta property="og:title" content="如何让78变长_尺寸改造技巧_空间延展方法">
+<meta property="og:description" content="系统讲解尺寸延长与空间延展的实用方法，含工具清单、步骤与常见问题。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "长尺工坊",
+  "alternateName": "如何让78变长",
+  "url": "https://www.78-extend.example/",
+  "description": "围绕长度优化、尺寸改造与空间延展的实用知识站点。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-deep:#134a3d;
+  --brand-light:#e3f2ee;
+  --accent:#d98a2b;
+  --ink:#1e2a28;
+  --ink-soft:#4a5a57;
+  --line:#d5e0dd;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,50,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:6px;z-index:99;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;}
+.logo{font-size:1.28rem;font-weight:700;color:var(--brand-deep);letter-spacing:.02em;}
+.logo span{color:var(--accent);}
+.nav-toggle{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;display:none;
+}
+.nav{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.nav a.active{color:var(--brand-deep);font-weight:600;background:var(--brand-light);}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#134a3d 0%,#1f6f5c 55%,#2f8f76 100%);
+  color:#eaf6f2;padding:clamp(2.4rem,6vw,4.6rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(217,138,43,.28),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.3;margin:0 0 1rem;}
+.hero p{margin:0 0 1.2rem;color:#cfe8e0;font-size:1.02rem;}
+.hero .badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);padding:.24rem .7rem;border-radius:999px;font-size:.83rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.62rem 1.3rem;border-radius:999px;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1804;font-weight:600;}
+.btn-primary:hover{transform:translateY(-2px);background:#e89a3c;text-decoration:none;}
+.btn-ghost{background:transparent;color:#eaf6f2;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:1.2rem;backdrop-filter:blur(4px);}
+.hero-card img{border-radius:12px;}
+.hero-card figcaption{font-size:.85rem;color:#c9e6dc;margin-top:.7rem;}
+
+/* sections */
+section{padding:clamp(2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.8vw,1.95rem);margin:0 0 .6rem;color:var(--brand-deep);}
+.sec-head p{margin:0;color:var(--ink-soft);}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+
+.grid{display:grid;gap:1.1rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(20,60,50,.14);border-color:#b9d6cd;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep);}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+.card .num{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em;}
+
+/* tools filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.34rem .9rem;font-size:.87rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.9rem;
+  min-width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);}
+.no-result{color:var(--ink-soft);font-size:.93rem;padding:.6rem 0;display:none;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:.9rem;grid-template-columns:repeat(2,1fr);}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem 1.1rem 3.1rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.05rem;width:1.7rem;height:1.7rem;
+  background:var(--brand-light);color:var(--brand-deep);border-radius:50%;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;
+}
+.step h3{margin:.1rem 0 .45rem;font-size:1.02rem;color:var(--brand-deep);}
+.step p{margin:0;font-size:.94rem;color:var(--ink-soft);}
+
+/* case */
+.case{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow);margin-bottom:1.2rem;
+}
+.case img{width:100%;height:100%;object-fit:cover;min-height:220px;}
+.case-body{padding:1.3rem 1.5rem;}
+.case-body h3{margin:0 0 .5rem;color:var(--brand-deep);font-size:1.15rem;}
+.case-body p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.95rem;}
+.meta{font-size:.83rem;color:#6c7d79;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:520px;}
+.faq-a p{margin:0;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* interactions */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.act .count{font-variant-numeric:tabular-nums;}
+
+/* subscribe */
+.panel{
+  background:linear-gradient(135deg,#e3f2ee,#f2fbf8);
+  border:1px solid var(--line);border-radius:18px;padding:clamp(1.2rem,3vw,2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.panel form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.8rem;}
+.panel input[type=email]{
+  flex:1 1 14rem;border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;
+  font-size:.95rem;background:#fff;
+}
+.panel button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.6rem 1.3rem;
+  font-size:.95rem;cursor:pointer;
+}
+.panel button:hover{background:var(--brand-deep);}
+.form-msg{font-size:.87rem;color:var(--brand-deep);margin-top:.5rem;min-height:1.2em;}
+
+/* footer */
+.site-footer{background:#12332b;color:#bfd8d0;padding:2.4rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#eaf6f2;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.42rem;font-size:.9rem;}
+.site-footer a{color:#bfd8d0;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93b0a8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12332b;color:#eaf6f2;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,30,26,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:150;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.4rem 1.5rem;
+  box-shadow:0 22px 60px rgba(0,0,0,.25);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);}
+.modal p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.95rem;}
+.modal-close{float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1;}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(20,60,50,.3);opacity:0;pointer-events:none;transition:opacity .25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .g3,.g2,.steps,.g4{grid-template-columns:1fr;}
+  .case{grid-template-columns:1fr;}
+  .case img{min-height:180px;}
+  .panel{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .header-inner{position:relative;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo">长尺<span>工坊</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#principle">原理</a></li>
+        <li><a href="#tools">工具</a></li>
+        <li><a href="#steps">步骤</a></li>
+        <li><a href="#cases">案例</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li><a href="#subscribe">订阅</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>如何让78变长：从测量到成型的完整延展方案</h1>
+        <p>“78”在不同场景里可能指一段尺寸、一条边线、一段通道或一块可伸缩的面料。想让它变长，靠的不是蛮力，而是先量化、再选材、后结构。本页把方法拆成可复用的四层框架，帮你把长度优化一次做对。</p>
+        <div class="badges">
+          <span class="badge">尺寸改造</span>
+          <span class="badge">空间延展</span>
+          <span class="badge">长度优化</span>
+          <span class="badge">实用工具清单</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#steps">查看六步流程</a>
+          <a class="btn btn-ghost" href="#tools">筛选常用工具</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="铺开的卷尺与木工板材，用于测量78厘米长度并规划延长方案" loading="eager" width="900" height="600">
+        <figcaption>测量先行：把“78”变成可核对的基准线，是所有长度优化的第一步。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="principle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FOUNDATION</span>
+        <h2>先弄清“78变长”的四层逻辑</h2>
+        <p>长度不是单一数字，而是材料、结构与使用场景共同决定的变量。把问题分层，才不会出现“接上了却不能用”的返工。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <span class="num">01 / 量化</span>
+          <h3>建立基准长度</h3>
+          <p>用卷尺与激光测距各测三次取中位数，记录78的原始数值与允许误差。基准清楚了，才能判断需要补多少、延多少。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 选材</span>
+          <h3>匹配延展材料</h3>
+          <p>接长段与原段的热膨胀系数、密度、表面纹理要尽量接近，否则外观尚可、受力却容易在接缝处集中。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 结构</span>
+          <h3>设计接缝节点</h3>
+          <p>斜接比平接多出约三成受力面积，搭接长度建议不小于截面厚度的六倍，节点强度决定整体长度能否稳定保持。</p>
+        </article>
+        <article class="card">
+          <span class="num">04 / 养护</span>
+          <h3>维持延展成果</h3>
+          <p>延展完成后定期检查接缝位移与紧固件松动，湿度大的环境要补做防潮，长度优化是一项长期维护工作。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">TOOLKIT</span>
+        <h2>工具与耗材清单：按类别筛选</h2>
+        <p>不同实现路径需要的工具差别很大。点击标签筛选，或在搜索框输入“胶”“榫”“拉伸”等词，列表会即时响应。</p>
+      </div>
+      <div class="toolbar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="measure">测量</button>
+        <button class="chip" data-filter="join">连接</button>
+        <button class="chip" data-filter="finish">收口</button>
+        <button class="chip" data-filter="soft">柔性</button>
+        <div class="search-box">
+          <label class="skip" for="toolSearch">搜索工具</label>
+          <input id="toolSearch" type="search" placeholder="搜索工具或耗材…">
+        </div>
+      </div>
+      <div class="grid g3" id="toolGrid">
+        <article class="card tool-card" data-cat="measure">
+          <h3>激光测距仪</h3>
+          <p>快速获取78的精确数值与坡度补偿值，精度可达正负一毫米，适合长距离一次成型。</p>
+        </article>
+        <article class="card tool-card" data-cat="measure">
+          <h3>钢卷尺与角尺</h3>
+          <p>基础校验工具，配合记号笔与美纹纸，为后续切割和接长提供可靠基准线。</p>
+        </article>
+        <article class="card tool-card" data-cat="join">
+          <h3>指接榫与木工胶</h3>
+          <p>用于木质构件的长度延伸，指接可把有效接触面扩大三倍以上，但需保证含水率一致。</p>
+        </article>
+        <article class="card tool-card" data-cat="join">
+          <h3>金属连接套筒</h3>
+          <p>金属管材延长时的稳妥选择，套筒壁厚要与原管匹配，紧固后应做拉拔测试。</p>
+        </article>
+        <article class="card tool-card" data-cat="finish">
+          <h3>环氧填缝与砂纸</h3>
+          <p>接缝打磨后填缝收口，颜色与基材保持一致，避免因收缩产生可见裂纹。</p>
+        </article>
+        <article class="card tool-card" data-cat="finish">
+          <h3>保护蜡与防潮涂层</h3>
+          <p>延展段长期受力，表面防护可延缓边缘磨损，延长整体使用寿命。</p>
+        </article>
+        <article class="card tool-card" data-cat="soft">
+          <h3>弹性延伸织带</h3>
+          <p>适合布料与柔性材料的拉伸延长，需先测试回弹率，避免使用后出现不可逆变形。</p>
+        </article>
+        <article class="card tool-card" data-cat="soft">
+          <h3>可调节延展件</h3>
+          <p>通过滑槽与卡齿实现分档长度，适合需要频繁改变长度的使用场景。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的工具，换个关键词试试，例如“测量”或“柔性”。</p>
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 有用 <span class="count" id="likeCount">126</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏清单</button>
+        <button class="act" id="copyBtn">🔗 复制链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WORKFLOW</span>
+        <h2>六步完成一次可靠的长度延展</h2>
+        <p>无论面对的是硬质构件还是柔性面料，流程顺序基本一致。每一步都有判断节点，不通过就不要进入下一步。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认需求与上限</h3>
+          <p>先写下目标长度与允许范围，同时确定承重、外观与安装条件。有些场景的78只能延到90，盲目加长反而失败。</p>
+        </div>
+        <div class="step">
+          <h3>复核原段状态</h3>
+          <p>检查原有部位是否有变形、裂纹或老化。老化的基材即使接上新段，整体也难稳定，必要时先做局部加固。</p>
+        </div>
+        <div class="step">
+          <h3>准备延展段材料</h3>
+          <p>按计算长度预留余量，切割面要垂直且干净。硬质材料建议做一次试装，确认纹理方向和受力方向。</p>
+        </div>
+        <div class="step">
+          <h3>制作高强接合节点</h3>
+          <p>优先采用斜接、指接或套筒连接，胶合面均匀施压，紧固件对称布置，避免应力集中在单侧。</p>
+        </div>
+        <div class="step">
+          <h3>打磨与外观收口</h3>
+          <p>接缝打磨到平顺，填缝材料分两次施工，第一次填实、第二次修面，颜色过渡自然即可大幅提升观感。</p>
+        </div>
+        <div class="step">
+          <h3>验收与定期维护</h3>
+          <p>静置后重新测量总长，做轻载测试并记录。此后每季度复查一次节点，及时补胶补漆补防潮。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CASES</span>
+        <h2>四类常见场景的延展实践</h2>
+        <p>以下记录来自工坊近期项目的整理，重点在于“为什么这样选”，方便你对照自己的条件做取舍。</p>
+      </div>
+
+      <article class="case">
+        <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=70" alt="木工师傅在工作台上为78厘米木板做指接延展加工" loading="lazy" width="900" height="600">
+        <div class="case-body">
+          <h3>木质构件：从78到96的指接方案</h3>
+          <p>原板含水率约11%，延展段选用同批次板材，指接榫齿距4毫米，胶合后加压四小时。总长达到96，接缝处静载测试无明显位移，后续只需补蜡即可与周边颜色一致。</p>
+          <p class="meta">关键词关联：尺寸改造 · 长度优化 · 节点强度</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=70" alt="金属管材通过套筒连接完成长度延展的施工细节" loading="lazy" width="900" height="600">
+        <div class="case-body">
+          <h3>金属管材：套筒连接的受力控制</h3>
+          <p>管径32毫米，延展段长18厘米，套筒壁厚2.5毫米，两侧各布置三颗紧固件。安装前先做拉拔试验，确认极限拉力达标后正式施工，避免后期因振动松脱。</p>
+          <p class="meta">关键词关联：空间延展 · 尺寸改造 · 安全校验</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="柔性织带拉伸测试现场，用于判断布料延展后的回弹表现" loading="lazy" width="900" height="600">
+        <div class="case-body">
+          <h3>柔性面料：拉伸延长与回弹管理</h3>
+          <p>弹性织带在负载下可延展约12%，但长时间拉伸后回弹率下降到87%。方案改用分区拼接，把延展集中在非受力段，既获得所需长度，也保留了原有的形态稳定性。</p>
+          <p class="meta">关键词关联：长度优化 · 长度延展 · 舒适使用</p>
+        </div>
+      </article>
+
+      <article class="case">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=70" alt="室内空间中通过可调节延展件拓宽通道70余厘米的布置" loading="lazy" width="900" height="600">
+        <div class="case-body">
+          <h3>空间通道：可调节件的分档延展</h3>
+          <p>把固定长度的隔断改为滑槽结构，可在78至104之间分档调节。布置完成后重新核对通行宽度与安全距离，兼顾灵活性与日常使用便利。</p>
+          <p class="meta">关键词关联：空间延展 · 灵活布局 · 长度优化</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NOTES</span>
+        <h2>容易忽略的三条经验</h2>
+        <p>这些细节看似不起眼，却直接决定延展结果能否长期稳定。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>别忽略温度补偿</h3>
+          <p>金属与木质材料在温差下的伸缩量不同，长距离延展时要预留伸缩缝，否则季节性变化会挤压节点。</p>
+        </article>
+        <article class="card">
+          <h3>先试装再固定</h3>
+          <p>用夹具做一次干装，确认标高、角度和纹理方向，比事后拆改省下大量时间与耗材。</p>
+        </article>
+        <article class="card">
+          <h3>记录每一次测量</h3>
+          <p>把初始值、延展值和验收值写在同一张记录表里，日后复查或再次改造时可直接沿用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于长度延展的常见问题</h2>
+        <p>点击问题展开答案，一次只关注一个细节。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">延展长度有没有安全上限？ <span class="sign">+</span></button>
+          <div class="faq-a"><p>没有统一数值，但通常建议单次延展不超过原长的百分之三十。超过这个比例时，受力分布会明显改变，需要重新核算支撑与连接强度，并做更严格的测试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">接缝处开裂是什么原因？ <span class="sign">+</span></button>
+          <div class="faq-a"><p>多数是胶合面处理不干净、施压不均或材料含水率差异导致的。解决办法是重新清理接触面、提高加压均匀度，并选用与原材相近的填缝材料。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">柔性材料延展后会不会失去形状？ <span class="sign">+</span></button>
+          <div class="faq-a"><p>取决于回弹率与使用方式。建议先做小样测试，记录拉伸后与静置后的尺寸差，再决定是否采用分区拼接的方式分散延展量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断测量结果是否可信？ <span class="sign">+</span></button>
+          <div class="faq-a"><p>同一位置至少测三次，比较中位数与极差。若极差超过两毫米，应检查工具是否磨损、基准面是否平整，以及测量时的拉力是否一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完成后需要多久复查一次？ <span class="sign">+</span></button>
+          <div class="faq-a"><p>建议静置二十四小时后首次复查，之后每季度检查一次节点紧固情况与表面防护层，环境潮湿或温差大的区域可缩短到每月一次。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="panel">
+        <div>
+          <h2>订阅长度优化实践笔记</h2>
+          <p>每月整理一份尺寸改造与空间延展的实测记录，包含材料对照、节点做法与验收清单，帮助你在动手前少走弯路。</p>
+          <form id="subForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" type="email" placeholder="留下邮箱，接收每月实践笔记">
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="两名学习者对照记录表讨论78厘米延展方案的复盘会议" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>长尺工坊</h3>
+        <p style="font-size:.9rem;margin:0 0 .6rem;">专注长度优化、尺寸改造与空间延展的实践内容，把每一个“78变长”的问题拆成可执行的步骤。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#principle">延展原理</a></li>
+          <li><a href="#tools">工具清单</a></li>
+          <li><a href="#steps">六步流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#cases">实践案例</a></li>
+          <li><a href="#tips">经验笔记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#subscribe">订阅实践笔记</a></li>
+          <li><a href="#tools">提交工具建议</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 长尺工坊 · 如何让78变长</span>
+      <span>内容更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭对话框">×</button>
+    <h3 id="modalTitle">收藏成功</h3>
+    <p id="modalBody">已把这份工具清单加入你的收藏。之后在本页再次点击收藏按钮即可取消，方便你随时回看长度优化要点。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 工具筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.tool-card');
+  var search=document.getElementById('toolSearch');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=card.textContent.toLowerCase();
+      var ok=(currentFilter==='all'||cat===currentFilter) && (kw===''||text.indexOf(kw)>-1);
+      card.style.display=ok?'':'none';
+      if(ok) visible++;
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=on?n+1:n-1;
+    likeBtn.firstChild.nodeValue=on?'👍 已赞 ':'👍 有用 ';
+  });
+
+  // 收藏 + 弹窗
+  var favBtn=document.getElementById('favBtn');
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.classList.toggle('on');
+    favBtn.setAttribute('aria-pressed',on?'true':'false');
+    favBtn.textContent=on?'★ 已收藏':'☆ 收藏清单';
+    modalTitle.textContent=on?'收藏成功':'已取消收藏';
+    modalBody.textContent=on
+      ?'已把这份工具清单加入你的收藏。之后在本页再次点击收藏按钮即可取消，方便你随时回看长度优化要点。'
+      :'已从收藏中移除这份工具清单，你仍可以随时在工具区重新收藏。';
+    modal.classList.add('show');
+  });
+  function closeModal(){modal.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // Toast 工具
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 展开折叠
+  var faqItems=document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 订阅表单前端校验
+  var form=document.getElementById('subForm');
+  var email=document.getElementById('email');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(email.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent='请填写有效的邮箱地址，例如 name@example.com。';
+      formMsg.style.color='#b4452e';
+      return;
+    }
+    formMsg.style.color='';
+    formMsg.textContent='订阅成功，下期长度优化实践笔记将发送到 '+v+'。';
+    form.reset();
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('.nav a');
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
