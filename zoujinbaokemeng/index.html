@@ -1,0 +1,1025 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝可梦_宝可梦集换式卡牌攻略_宝可梦世界全图鉴解析</title>
+<meta name="description" content="宝可梦品牌站点，汇集宝可梦图鉴速览、集换式卡牌攻略、动画与游戏资讯、训练家故事与活动日历，助你了解宝可梦的世界与收藏之道。">
+<meta name="keywords" content="宝可梦,宝可梦卡牌,宝可梦图鉴,宝可梦训练家,宝可梦动画">
+<link rel="canonical" href="https://www.pokemon-hub.example/">
+<meta property="og:title" content="宝可梦｜探索宝可梦的世界">
+<meta property="og:description" content="宝可梦图鉴速览、卡牌攻略、动画资讯与训练家社区一站掌握。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-deep:#1e3f96;
+  --brand-soft:#e7edfd;
+  --accent:#f2b705;
+  --accent-deep:#b88700;
+  --ink:#1b2436;
+  --ink-soft:#4a566e;
+  --line:#d6def0;
+  --bg:#f5f8ff;
+  --bg-alt:#eef3ff;
+  --white:#ffffff;
+  --danger:#d64545;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,63,150,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+  width:min(100% - 2rem,var(--maxw));margin-inline:auto;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand-deep);text-decoration:none;flex-shrink:0;
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#fff 0 22%,var(--accent) 22% 48%,var(--brand) 48% 100%);
+  box-shadow:inset 0 0 0 3px var(--white),0 3px 10px rgba(31,63,150,.28);
+  flex:0 0 auto;
+}
+.logo:hover{text-decoration:none;opacity:.86;}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.25rem;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.header-cta{margin-left:.4rem;flex-shrink:0;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:none;border-radius:999px;cursor:pointer;font-weight:700;
+  padding:.62rem 1.25rem;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,95,208,.32);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-accent{background:var(--accent);color:#2a2200;box-shadow:0 6px 18px rgba(242,183,5,.35);}
+.btn-accent:hover{background:#ffc824;transform:translateY(-2px);color:#2a2200;text-decoration:none;}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;color:var(--brand-deep);}
+.btn-sm{padding:.4rem .9rem;font-size:.85rem;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(155deg,#1e3f96 0%,#2f5fd0 48%,#6f95ee 100%);
+  color:#fff;
+  padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;
+  background:radial-gradient(ellipse at 50% 100%,rgba(255,255,255,.28),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;position:relative;z-index:2;
+}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.3rem .95rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;}
+.hero h1 span{color:#ffd84d;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e8eeff;margin:0 0 1.8rem;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;max-width:34rem;
+}
+.stat{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  border-radius:14px;padding:.85rem 1rem;
+}
+.stat b{display:block;font-size:1.5rem;color:#ffd84d;line-height:1.2;}
+.stat span{font-size:.82rem;color:#dbe5ff;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(15,35,90,.45);
+  border:4px solid rgba(255,255,255,.4);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- Sections ---------- */
+section{padding:4rem 0;}
+.section-alt{background:var(--bg-alt);}
+.section-head{max-width:52rem;margin-bottom:2.2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,2.8vw,2.1rem);margin:0 0 .7rem;position:relative;padding-left:1rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:.42rem;border-radius:99px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.section-head p{color:var(--ink-soft);margin:0;font-size:1.02rem;}
+
+/* ---------- Search & filter ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.8rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--white);
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .5rem .45rem 1rem;
+  flex:1 1 20rem;box-shadow:var(--shadow);
+}
+.search-box input{
+  border:none;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);min-width:0;
+}
+.search-box::before{content:"🔍";font-size:.95rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:var(--white);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.38rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1.2rem;}
+
+/* ---------- Cards grid ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr));}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr));}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(31,63,150,.18);border-color:#b9c8ef;}
+.card-media{position:relative;background:var(--brand-soft);}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(27,36,54,.82);color:#fff;
+  font-size:.75rem;padding:.22rem .7rem;border-radius:999px;font-weight:600;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.12rem;line-height:1.45;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.93rem;flex:1;}
+.meta{display:flex;gap:.7rem;flex-wrap:wrap;font-size:.8rem;color:#6c7893;}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.4rem;flex-wrap:wrap;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--bg-alt);border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:999px;padding:.34rem .8rem;font-size:.83rem;cursor:pointer;transition:.2s;font-weight:600;
+}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#b9c8ef;}
+.icon-btn.liked{background:#ffe9e9;border-color:#f5b5b5;color:var(--danger);}
+.icon-btn.saved{background:#fff5d6;border-color:#efd27f;color:var(--accent-deep);}
+.empty-msg{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- Feature list ---------- */
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;}
+.feature{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  box-shadow:var(--shadow);transition:.25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#b9c8ef;}
+.feature .ico{
+  width:2.9rem;height:2.9rem;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--brand),#6f95ee);color:#fff;font-size:1.35rem;margin-bottom:.9rem;
+}
+.feature h3{margin:0 0 .5rem;font-size:1.08rem;}
+.feature p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* ---------- About split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:.2rem 0 1rem;}
+.split p{color:var(--ink-soft);margin:0 0 1rem;}
+.checklist{list-style:none;padding:0;margin:0 0 1.4rem;display:grid;gap:.6rem;}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink);}
+.checklist li::before{
+  content:"✔";color:var(--brand);font-weight:800;flex:0 0 auto;
+  background:var(--brand-soft);width:1.35rem;height:1.35rem;border-radius:50%;
+  display:grid;place-items:center;font-size:.72rem;margin-top:.28rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:56rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .chev{transition:transform .25s;color:var(--brand);flex:0 0 auto;}
+.faq-item.open .faq-q .chev{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  color:var(--ink-soft);font-size:.95rem;padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:26rem;padding:0 1.2rem 1.1rem;}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.4rem;}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.tl-item{position:relative;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem;box-shadow:var(--shadow);}
+.tl-item::before{
+  content:"";position:absolute;left:-1.32rem;top:1.35rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px var(--white),0 0 0 4px var(--line);
+}
+.tl-item time{font-size:.8rem;color:var(--brand-deep);font-weight:700;letter-spacing:.03em;}
+.tl-item h3{margin:.25rem 0 .35rem;font-size:1.02rem;}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+/* ---------- Newsletter / CTA ---------- */
+.cta-band{
+  background:linear-gradient(140deg,#1e3f96,#2f5fd0 60%,#5b84e6);
+  color:#fff;border-radius:22px;padding:2.6rem 2.2rem;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 44px rgba(31,63,150,.28);
+}
+.cta-band h2{margin:0 0 .7rem;font-size:clamp(1.4rem,2.4vw,1.9rem);}
+.cta-band p{margin:0;color:#dfe7ff;font-size:.98rem;}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+.form-row input{
+  flex:1 1 12rem;min-width:0;border:none;border-radius:999px;padding:.72rem 1.1rem;font-size:.95rem;color:var(--ink);
+}
+.form-note{font-size:.8rem;color:#cfdcff;margin-top:.6rem;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#152144;color:#c3cde6;padding:3rem 0 1.5rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .9rem;letter-spacing:.04em;}
+.site-footer a{color:#c3cde6;font-size:.9rem;}
+.site-footer a:hover{color:#ffd84d;}
+.footer-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.footer-about p{font-size:.9rem;line-height:1.75;margin:.8rem 0 0;max-width:26rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#93a1c4;
+}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.15rem;}
+
+/* ---------- Floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(31,63,150,.4);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:none;}
+.to-top:hover{background:var(--brand-deep);}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:100;
+  opacity:0;pointer-events:none;transition:.28s;max-width:92vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- Comments ---------- */
+.comment-toggle{margin-top:.2rem;}
+.comment-panel{
+  border-top:1px dashed var(--line);margin-top:.7rem;padding-top:.8rem;
+  display:none;font-size:.9rem;color:var(--ink-soft);
+}
+.comment-panel.open{display:block;}
+.comment-list{list-style:none;margin:0 0 .7rem;padding:0;display:grid;gap:.55rem;}
+.comment-list li{background:var(--bg-alt);border-radius:10px;padding:.55rem .8rem;line-height:1.6;}
+.comment-list b{color:var(--brand-deep);font-size:.85rem;margin-right:.4rem;}
+.comment-form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.comment-form input{
+  flex:1 1 10rem;min-width:0;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem .9rem;font-size:.88rem;background:#fff;color:var(--ink);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem;}
+  .hero{padding:3.4rem 0 3.8rem;}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .features{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .split{grid-template-columns:1fr;gap:1.8rem;}
+  .cta-band{grid-template-columns:1fr;gap:1.4rem;padding:2.2rem 1.6rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  section{padding:2.8rem 0;}
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(31,63,150,.16);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;font-size:1rem;}
+  .header-cta{display:none;}
+  .grid-3,.grid-2,.features{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;max-width:none;}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero h1{font-size:1.85rem;}
+  .to-top{right:.8rem;bottom:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="宝可梦 品牌首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>宝可梦</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#zukan">宝可梦图鉴</a></li>
+        <li><a href="#cards">卡牌攻略</a></li>
+        <li><a href="#culture">动画与影像</a></li>
+        <li><a href="#trainers">训练家故事</a></li>
+        <li><a href="#news">动态日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm" href="#join">加入训练家</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">POKÉMON WORLD · 训练家内容中心</span>
+        <h1 id="hero-title">走进<span>宝可梦</span>的奇妙世界<br>从图鉴到卡牌的全景指南</h1>
+        <p class="lead">在这里，我们围绕宝可梦这一主题，持续整理图鉴速览、集换式卡牌构筑思路、动画与影像回顾，以及训练家社群的真实故事。无论你是刚踏上旅程的新手训练家，还是收藏多年的资深玩家，都能找到适合自己的那份指南。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#zukan">浏览宝可梦图鉴</a>
+          <a class="btn btn-ghost" href="#cards">查看卡牌攻略</a>
+        </div>
+        <div class="hero-stats" aria-label="站点数据概览">
+          <div class="stat"><b>1025</b><span>宝可梦图鉴条目</span></div>
+          <div class="stat"><b>86</b><span>卡牌构筑解析</span></div>
+          <div class="stat"><b>240+</b><span>训练家投稿故事</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1613771404721-1f92d799e49f?auto=format&fit=crop&w=1200&q=80" alt="训练家手持宝可梦集换式卡牌进行对战的场景" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 图鉴 -->
+  <section id="zukan" class="section-alt" aria-labelledby="zukan-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="zukan-title">宝可梦图鉴速览：从初代伙伴到最新世代</h2>
+        <p>宝可梦的图鉴体系横跨八个世代，属性、特性与进化链条层层嵌套。下面精选几条常见路线，帮助你在图鉴的庞大目录里快速定位，理解属性克制、特性应用与队伍搭配的基本逻辑。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索宝可梦图鉴与卡牌内容</label>
+          <input id="searchInput" type="search" placeholder="输入宝可梦名称或卡牌关键词，例如「火焰」「电气」" autocomplete="off">
+        </div>
+        <div class="tags" id="tagFilter" role="group" aria-label="属性标签筛选">
+          <button class="tag-btn active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="火" type="button">火属性</button>
+          <button class="tag-btn" data-tag="水" type="button">水属性</button>
+          <button class="tag-btn" data-tag="草" type="button">草属性</button>
+          <button class="tag-btn" data-tag="电" type="button">电属性</button>
+          <button class="tag-btn" data-tag="卡牌" type="button">卡牌</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" role="status" aria-live="polite">当前展示全部条目。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tags="火 卡牌" data-keywords="火焰 火属性 火之军团 进攻 爆发">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1613771404721-1f92d799e49f?auto=format&fit=crop&w=800&q=80" alt="火属性宝可梦卡牌摆放在桌面上的特写" loading="lazy" width="800" height="500">
+            <span class="badge">火属性</span>
+          </div>
+          <div class="card-body">
+            <h3>火属性宝可梦：高爆发的进攻节奏</h3>
+            <p>火属性宝可梦普遍拥有出色的直接伤害能力，卡组构筑时常围绕能量加速展开。理解火焰之力在前期铺垫中的价值，能让你的进攻节奏更稳定。</p>
+            <div class="meta"><span>图鉴条目</span><span>属性克制</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水 卡牌" data-keywords="水箭龟 水属性 防守 水系 平衡">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="水属性宝可梦主题的蓝色对战卡牌与骰子" loading="lazy" width="800" height="500">
+            <span class="badge">水属性</span>
+          </div>
+          <div class="card-body">
+            <h3>水属性宝可梦：稳健防守与续航体系</h3>
+            <p>水属性以均衡的攻防著称，适合喜欢中后期运营的训练家。水箭龟一类的防守型组合在持久战中优势明显，配合回复手段可以拖垮对手的节奏。</p>
+            <div class="meta"><span>图鉴条目</span><span>队伍搭配</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="草 卡牌" data-keywords="草属性 妙蛙 生长 控制 消耗">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="草属性宝可梦卡牌与绿色卡套的桌面展示" loading="lazy" width="800" height="500">
+            <span class="badge">草属性</span>
+          </div>
+          <div class="card-body">
+            <h3>草属性宝可梦：生长与控制并存</h3>
+            <p>草属性擅长干扰与状态施加，通过消耗对手的行动资源获取优势。掌握草属性宝可梦的成长曲线，是在长局对战中取胜的关键一步。</p>
+            <div class="meta"><span>图鉴条目</span><span>状态控制</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="电 卡牌" data-keywords="皮卡丘 电属性 速度 快攻 电气">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80" alt="电属性宝可梦皮卡丘形象的收藏卡牌近景" loading="lazy" width="800" height="500">
+            <span class="badge">电属性</span>
+          </div>
+          <div class="card-body">
+            <h3>电属性宝可梦：速度优先的快攻思路</h3>
+            <p>电属性以先手和速度见长，皮卡丘是许多训练家最初记住的宝可梦。围绕速度构筑的快攻卡组，往往能在对手建立阵型之前完成压制。</p>
+            <div class="meta"><span>明星宝可梦</span><span>快攻构筑</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">311</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="卡牌 火" data-keywords="集换式卡牌 卡组构筑 稀有度 版本 收藏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="玩家整理宝可梦集换式卡牌收藏册的近景" loading="lazy" width="800" height="500">
+            <span class="badge">卡牌攻略</span>
+          </div>
+          <div class="card-body">
+            <h3>集换式卡牌构筑：从稀有度到实战价值</h3>
+            <p>卡牌的价值既体现在稀有度上，也体现在实战中的功能定位。高稀有度卡牌未必适合所有卡组，理解版本环境与卡牌功能，才能做出明智的收藏与组卡决策。</p>
+            <div class="meta"><span>卡牌攻略</span><span>收藏建议</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">205</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+            <button class="icon-btn comment-toggle" type="button" aria-expanded="false">💬 查看读者评论（2）</button>
+            <div class="comment-panel" hidden>
+              <ul class="comment-list">
+                <li><b>小智粉丝</b>很实用的稀有度解析，看完立刻整理了卡册。</li>
+                <li><b>卡牌新手</b>希望下一篇能讲讲防伪与品相判断。</li>
+              </ul>
+              <form class="comment-form" data-comment-form>
+                <input type="text" placeholder="写下你的评论…" aria-label="输入评论内容">
+                <button class="btn btn-primary btn-sm" type="submit">发表</button>
+              </form>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水 电" data-keywords="道馆 对战 属性相克 阵容 新手">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=80" alt="宝可梦对战现场的桌面布局与卡垫" loading="lazy" width="800" height="500">
+            <span class="badge">对战教学</span>
+          </div>
+          <div class="card-body">
+            <h3>属性相克入门：新手训练家的第一课</h3>
+            <p>属性相克是宝可梦对战的基础规则，火克草、水克火、电克水，形成循环依赖。了解这条相克链，能帮助你在构筑卡组时预留更多应对空间。</p>
+            <div class="meta"><span>对战教学</span><span>新手必读</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">167</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 卡牌攻略 -->
+  <section id="cards" aria-labelledby="cards-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cards-title">卡牌攻略：构筑、环境与实战节奏</h2>
+        <p>集换式卡牌是宝可梦文化中最具策略性的部分之一。这里从能量管理、抽滤配置、场面交换三个维度，拆解一套卡组从成形到稳定的完整过程。</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🔥</div>
+          <h3>能量与节奏</h3>
+          <p>能量是卡组运转的血液。火属性卡组追求能量加速与前期压制，水属性卡组更依赖能量储备后的中后期爆发。合理分配能量卡数量，是稳定出牌的第一步。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>抽滤与检索</h3>
+          <p>能否稳定抽到关键宝可梦，直接决定对局走向。优秀的抽滤配置能减少卡手概率，让训练家把注意力集中在本局战术执行上。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>场面交换</h3>
+          <p>宝可梦对战讲究取舍。何时用高数值宝可梦换掉对手的核心，何时保留资源等待反击，是训练家判断力的集中体现。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">📈</div>
+          <h3>环境读解</h3>
+          <p>版本更迭会改变卡组强度。留意近期赛事中上位卡组的构成，有助于判断哪些宝可梦值得投入收藏与实战。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">💎</div>
+          <h3>稀有度与保值</h3>
+          <p>闪卡、全图卡、限定版本卡牌的收藏逻辑各不相同。购买前了解发行渠道与保存方式，能更好地保护你的宝可梦收藏。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>社群与赛事</h3>
+          <p>线下道馆与线上社区是训练家交流的重要场所。参与交流不仅能提升牌技，也能结识同行，共同分享宝可梦带来的乐趣。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动画与影像 -->
+  <section id="culture" class="section-alt" aria-labelledby="culture-title">
+    <div class="wrap split">
+      <figure style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=1000&q=80" alt="家庭客厅中观看宝可梦动画的温馨场景" loading="lazy" width="1000" height="750">
+      </figure>
+      <div>
+        <span class="eyebrow" style="background:var(--brand-soft);color:var(--brand-deep);border-color:#c9d6f6;margin-bottom:.8rem;">ANIMATION & FILM</span>
+        <h2 id="culture-title">动画与影像：陪伴成长的宝可梦故事</h2>
+        <p>从电视动画到剧场版电影，宝可梦的影像作品记录了无数训练家与伙伴相遇、并肩前行的瞬间。那份关于勇气、友情与探索的心情，至今仍在影响新的观众。</p>
+        <p>我们整理了不同阶段的代表作品，梳理它们的叙事风格与角色成长。对许多观众来说，看到小智与皮卡丘的旅程，就像重温自己那几年的夏天。</p>
+        <ul class="checklist">
+          <li>按年代梳理宝可梦动画的主要篇章与角色登场</li>
+          <li>剧场版主题解析：环境、共生与伙伴关系</li>
+          <li>热门宝可梦角色的形象演变与设计思路</li>
+          <li>适合亲子共同观看的入门推荐清单</li>
+        </ul>
+        <a class="btn btn-primary" href="#news">查看影像活动日历</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 训练家故事 -->
+  <section id="trainers" aria-labelledby="trainers-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="trainers-title">训练家故事：来自社群的真实收藏</h2>
+        <p>每一张卡牌背后都有一段回忆，每一次对战都留下一个瞬间。这里收录训练家们分享的收藏经历、道馆见闻与伙伴相处日常。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=900&q=80" alt="一位年轻训练家展示珍藏的宝可梦卡牌册" loading="lazy" width="900" height="560">
+            <span class="badge">训练家专访</span>
+          </div>
+          <div class="card-body">
+            <h3>“第一张闪卡，改变了我对收藏的理解”</h3>
+            <p>来自杭州的训练家小林，从小学开始收集宝可梦卡牌。她谈起自己第一张闪卡时说，更重要的是那份被理解与被鼓励的感觉。如今她会参加当地的卡牌交流会，把经验分享给新玩家。</p>
+            <div class="meta"><span>收藏故事</span><span>社区分享</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">58</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=900&q=80" alt="两位训练家在卡片展示桌旁交流宝可梦卡组" loading="lazy" width="900" height="560">
+            <span class="badge">道馆见闻</span>
+          </div>
+          <div class="card-body">
+            <h3>周末道馆里的宝可梦对局日常</h3>
+            <p>每周六下午，本地卡牌店内都会坐满训练家。他们带着自己反复调整的卡组，交换思路、纠正失误。在这里，输赢之外更重要的是那份对宝可梦的喜爱。</p>
+            <div class="meta"><span>线下活动</span><span>对战交流</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇内容"><span class="heart">♡</span> <span class="like-count">43</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇内容">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" aria-label="复制链接">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态日历 -->
+  <section id="news" class="section-alt" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">宝可梦动态日历：近期活动与资讯速递</h2>
+        <p>从新卡包发售到线下交流，我们把与宝可梦相关的重要时间节点整理成日历，方便你提前安排行程与收藏预算。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-12">2026年12月12日</time>
+          <h3>宝可梦集换式卡牌冬季交流日</h3>
+          <p>多地道馆同步开展交流活动，现场设有新手教学桌与卡牌品相检查服务，适合刚接触宝可梦卡牌的新训练家参与。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-12-20">2026年12月20日</time>
+          <h3>年度宝可梦图鉴更新预告</h3>
+          <p>图鉴条目将补充新世代的宝可梦形态与属性说明，并同步更新属性相克表的互动查询功能。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2027-01-05">2027年1月5日</time>
+          <h3>冬季主题卡组构筑公开课</h3>
+          <p>线上公开课聚焦能量管理与抽滤配置，由资深训练家分享实战思路，课后提供卡组清单供参考。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2027-01-18">2027年1月18日</time>
+          <h3>宝可梦动画主题观影会</h3>
+          <p>亲子观影场次开放报名，现场会展示部分经典宝可梦动画片段，并设置问答环节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问答：新手训练家最关心的问题</h2>
+        <p>下面整理了训练家们在入门阶段最常提出的问题，帮助你更快进入宝可梦的世界。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宝可梦卡牌新手应该从哪里开始？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">建议从入门卡组开始，先熟悉能量、宝可梦、训练家三类卡牌的基本作用。完成十场左右的休闲对局后，再根据喜好选择属性方向进行构筑，这样比一开始就追求复杂卡组更容易建立信心。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样判断一张宝可梦卡牌的收藏价值？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以从稀有度、发行版本、保存品相和角色人气四个角度综合判断。品相方面要留意边角磨损、表面划痕与覆膜状态，日常使用卡套与硬质卡砖能有效减缓损耗。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">属性相克在对战中到底有多重要？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">属性相克是基础但并非全部。它决定了输出的效率，但真正影响胜负的还有能量调度、抽滤稳定度与场面取舍。新手可以先掌握相克链循环，再逐步学习节奏管理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下的宝可梦交流活动适合小孩参加吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">多数交流活动会设置新手教学区与家长陪同区域，节奏较为轻松。建议提前确认活动是否分龄或设新手场次，并携带基础卡组与卡套，方便随时加入交流。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么不同版本的宝可梦卡牌价格差异很大？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">价格通常由发行量、稀有度层级、赛事环境中的实用度以及角色人气共同决定。热门角色、限定版本与高稀有度卡牌往往更受收藏者关注，但收藏仍应以个人喜爱为主。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">加入宝可梦训练家社群</h2>
+          <p>订阅每周精选，获取图鉴更新、卡牌构筑解析、动画资讯与线下活动提醒。我们只发送与宝可梦相关的内容，频率克制，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm">
+            <label for="subEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+            <input id="subEmail" type="email" required placeholder="输入你的邮箱地址">
+            <button class="btn btn-accent" type="submit">立即订阅</button>
+          </form>
+          <p class="form-note">提交即表示同意接收宝可梦主题资讯推送。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span>宝可梦</span>
+        </div>
+        <p>宝可梦主题内容中心，提供图鉴速览、集换式卡牌攻略、动画资讯与训练家社群故事，陪伴每一位训练家探索宝可梦的世界。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul class="footer-list">
+          <li><a href="#zukan">宝可梦图鉴速览</a></li>
+          <li><a href="#cards">卡牌攻略解析</a></li>
+          <li><a href="#culture">动画与影像</a></li>
+          <li><a href="#trainers">训练家故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul class="footer-list">
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#news">活动日历</a></li>
+          <li><a href="#join">订阅资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul class="footer-list">
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#trainers">投稿分享</a></li>
+          <li><a href="#join">联系方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 宝可梦训练家内容中心 · 内容仅供学习交流</span>
+      <span>宝可梦、Pokémon 相关名称与形象商标归其权利人所有</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "宝可梦训练家内容中心",
+  "url": "https://www.pokemon-hub.example/",
+  "description": "宝可梦主题品牌站点，涵盖图鉴速览、集换式卡牌攻略、动画资讯与训练家社群故事。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "宝可梦训练家内容中心",
+    "logo": "https://www.pokemon-hub.example/logo.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"宝可梦卡牌新手应该从哪里开始？","acceptedAnswer":{"@type":"Answer","text":"建议从入门卡组开始，先熟悉能量、宝可梦、训练家三类卡牌的基本作用，完成十场左右休闲对局后再按喜好选择属性方向。"}},
+    {"@type":"Question","name":"怎样判断一张宝可梦卡牌的收藏价值？","acceptedAnswer":{"@type":"Answer","text":"可从稀有度、发行版本、保存品相和角色人气四个角度综合判断，并注意使用卡套与硬质卡砖保护品相。"}},
+    {"@type":"Question","name":"属性相克在对战中到底有多重要？","acceptedAnswer":{"@type":"Answer","text":"属性相克决定输出效率，但影响胜负的还有能量调度、抽滤稳定度与场面取舍，新手应先掌握相克链循环再学习节奏管理。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-55% 0px -40% 0px', threshold:0});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+
+  /* ---------- Search + tag filter ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('#tagFilter .tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var resultHint = document.getElementById('resultHint');
+  var grid = document.getElementById('cardGrid');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var queryOk = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var ok = tagOk && queryOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var existing = grid.querySelector('.empty-msg');
+    if(shown === 0){
+      if(!existing){
+        var d = document.createElement('div');
+        d.className = 'empty-msg';
+        d.textContent = '没有找到匹配的宝可梦条目，试试更换属性标签或关键词，例如「卡牌」「火焰」「电气」。';
+        grid.appendChild(d);
+      }
+    }else if(existing){
+      existing.remove();
+    }
+    resultHint.textContent = '当前展示 ' + shown + ' 条结果' +
+      (currentTag === 'all' ? '' : '（属性：' + currentTag + '）') +
+      (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- Like / Save / Share ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var heart = btn.querySelector('.heart');
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      heart.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已为这条宝可梦内容点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的宝可梦清单' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可分享给其他训练家');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制，可分享给其他训练家'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* ---------- Comments ---------- */
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = panel.classList.toggle('open');
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '💬 收起读者评论' : '💬 查看读者评论';
+    });
+  });
+  document.querySelectorAll('[data-comment-form]').forEach(function(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var input = form.querySelector('input');
+      var val = (input.value || '').trim();
+      if(!val){ showToast('请输入评论内容'); return; }
+      var list = form.parentElement.querySelector('.comment-list');
+      var li = document.createElement('li');
+      var b = document.createElement('b');
+      b.textContent = '我';
+      li.appendChild(b);
+      li.appendChild(document.createTextNode(val));
+      list.appendChild(li);
+      input.value = '';
+      showToast('评论已发表，感谢分享你的训练家心得');
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- Subscribe ---------- */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，欢迎成为新的宝可梦训练家');
+    subForm.reset();
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
